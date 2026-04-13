@@ -9,7 +9,8 @@ import {
     Users,
     Clock,
     Zap,
-    Sparkles
+    Sparkles,
+    HeartPulse
 } from "lucide-react";
 import {
     SectionHeading,
@@ -51,7 +52,7 @@ const features = [
     }
 ];
 
-import { HeartPulse } from "lucide-react";
+
 
 export default function WhyChooseUs() {
     return (

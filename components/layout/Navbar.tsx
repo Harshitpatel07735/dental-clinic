@@ -78,7 +78,7 @@ export default function Navbar() {
                                     <Link
                                         href={link.href}
                                         className={`group relative py-2 px-1 text-sm font-semibold uppercase tracking-widest transition-all duration-300 ${scrolled ? "text-primary/70 hover:text-primary" : "text-primary/70 hover:text-primary"
-                                            } ${isActive(link.href) ? "text-primary!" : ""}`}
+                                            } ${isActive(link.href) ? "text-primary" : ""}`}
                                     >
                                         {link.label}
                                         {link.children && <ChevronDown size={12} className="inline ml-1 opacity-50 group-hover:rotate-180 transition-transform" />}

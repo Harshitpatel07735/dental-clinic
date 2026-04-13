@@ -214,7 +214,7 @@ export default function Footer() {
 
                     <div className="flex flex-col items-center md:items-end gap-2">
                         <div className="flex items-center gap-6 text-[10px] font-black uppercase tracking-widest text-gray-400">
-                            <Link href="/privacy-policy" className="hover:text-primary transition-colors">Privacy Privacy</Link>
+                            <Link href="/privacy-policy" className="hover:text-primary transition-colors">Privacy Policy</Link>
                             <Link href="/terms-of-service" className="hover:text-primary transition-colors">Terms of Service</Link>
                         </div>
                         <p className="text-[10px] text-gray-400 uppercase tracking-widest flex items-center gap-2">

@@ -75,9 +75,10 @@ export default function RootLayout({
     <html lang="en" className="scroll-smooth" suppressHydrationWarning>
       <body
         className={`${outfit.variable} ${cormorant.variable} ${inter.variable} font-sans antialiased bg-background text-foreground`}
+        suppressHydrationWarning
       >
         <Navbar />
-        <main className="min-h-screen">{children}</main>
+        <main className="min-h-screen" suppressHydrationWarning>{children}</main>
         <Footer />
         <WhatsAppButton />
         <CallButton />
